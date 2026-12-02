@@ -1,0 +1,25 @@
+{
+  "note": "Bổ sung augmentation nâng cao offline dán vật thể (paste_person=4, paste_car=3, copies=2) lên ảnh nền thật (apply_to=real) kèm tăng iterations lên 800 để khắc phục thiếu mẫu person ở kích thước nhỏ trên đường thật.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_person": 4,
+    "paste_car": 3,
+    "brightness": 0.15,
+    "contrast": 0.15,
+    "blur": 0.5
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

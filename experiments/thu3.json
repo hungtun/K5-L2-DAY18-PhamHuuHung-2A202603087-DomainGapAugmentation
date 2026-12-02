@@ -1,0 +1,10 @@
+{
+  "note": "Lọc 60 ảnh synthetic ban ngày, không mưa, không sương mù và có ít nhất 1 ô tô (loại cảnh đêm/mưa/sương và cảnh chỉ có minibus không gán nhãn) để thu hẹp domain gap so với thu2.",
+  "real": 3,
+  "synth": {"count": 60, "night": 0, "rain": 0, "fog": 0, "min_car": 1},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

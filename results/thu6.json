@@ -1,0 +1,94 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Bổ sung augmentation nâng cao offline dán vật thể (paste_person=4, paste_car=3, copies=2) lên ảnh nền thật (apply_to=real) kèm tăng iterations lên 800 để khắc phục thiếu mẫu person ở kích thước nhỏ trên đường thật.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 2,
+      "apply_to": "real",
+      "paste_person": 4,
+      "paste_car": 3,
+      "brightness": 0.15,
+      "contrast": 0.15,
+      "blur": 0.5
+    },
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 60
+  },
+  "device": "mps",
+  "train_seconds": 252,
+  "labels": "78207d802d02",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 10,
+        "fp": 11,
+        "ap50": 32.0,
+        "recall": 41.7,
+        "precision": 47.6
+      },
+      "car": {
+        "support": 105,
+        "tp": 68,
+        "fp": 14,
+        "ap50": 73.9,
+        "recall": 64.8,
+        "precision": 82.9
+      },
+      "all": {
+        "support": 129,
+        "tp": 78,
+        "fp": 25,
+        "ap50": 53.0,
+        "recall": 60.5,
+        "precision": 75.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật để bổ sung mẫu person và kiểm tra xem AP50 trên ảnh thật có tăng so với real_only hay bị domain gap kéo giảm.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

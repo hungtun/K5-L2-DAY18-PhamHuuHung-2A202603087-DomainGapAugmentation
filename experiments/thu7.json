@@ -1,0 +1,25 @@
+{
+  "note": "Kết hợp cấu hình tốt nhất từ thu6 với lọc 100 ảnh synthetic ban ngày không sương mù có ô tô (night=0, fog=0, min_car=1), tăng độ phân giải imgsz=640 để bắt vật nhỏ, mở khóa toàn bộ backbone (freeze=0) và train 1000 bước.",
+  "real": 3,
+  "synth": {"count": 100, "night": 0, "fog": 0, "min_car": 1},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_person": 4,
+    "paste_car": 3,
+    "brightness": 0.15,
+    "contrast": 0.15,
+    "blur": 0.3
+  },
+  "iterations": 1000,
+  "imgsz": 640,
+  "freeze": 0
+}

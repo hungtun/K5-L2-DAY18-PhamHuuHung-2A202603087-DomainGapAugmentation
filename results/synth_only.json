@@ -1,0 +1,79 @@
+{
+  "name": "synth_only",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Baseline của lớp: chỉ ảnh synthetic, không augmentation. Dùng để đo gap. Không sửa file này.",
+    "real": 0,
+    "synth": {
+      "count": 448
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 0,
+    "synth": 448,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 110,
+  "labels": "78207d802d02",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 4,
+        "fp": 2,
+        "ap50": 17.6,
+        "recall": 16.7,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 105,
+        "tp": 36,
+        "fp": 3,
+        "ap50": 49.2,
+        "recall": 34.3,
+        "precision": 92.3
+      },
+      "all": {
+        "support": 129,
+        "tp": 40,
+        "fp": 5,
+        "ap50": 33.4,
+        "recall": 31.0,
+        "precision": 88.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Giảm ảnh mô phỏng từ 200 xuống 100 và lặp ảnh thật 3 lần (90 thật : 100 synth) để cân bằng hai miền dữ liệu, tránh ảnh thật bị loãng như ở thu1.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

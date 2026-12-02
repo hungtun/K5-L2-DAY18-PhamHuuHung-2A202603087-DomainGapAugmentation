@@ -1,0 +1,87 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4, bật thêm augmentation nâng cao mosaic=1.0 (ghép 4 ảnh) để tạo nhiều vật thể nhỏ và trộn trực tiếp bối cảnh ảnh thật với ảnh synthetic trong cùng một khung hình.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 169,
+  "labels": "78207d802d02",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 8,
+        "fp": 7,
+        "ap50": 26.5,
+        "recall": 33.3,
+        "precision": 53.3
+      },
+      "car": {
+        "support": 105,
+        "tp": 58,
+        "fp": 5,
+        "ap50": 68.7,
+        "recall": 55.2,
+        "precision": 92.1
+      },
+      "all": {
+        "support": 129,
+        "tp": 66,
+        "fp": 12,
+        "ap50": 47.6,
+        "recall": 51.2,
+        "precision": 84.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}
